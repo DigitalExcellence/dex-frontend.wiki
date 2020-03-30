@@ -13,6 +13,7 @@ For your local environment and workspace you will need to install a few things f
  1. An IDE of your choice
  2. Node.js
  3. an NPM package manager
+ 4. Configure Visual Studio Code
 
 Follow the steps on [https://angular.io/guide/setup-local](https://angular.io/guide/setup-local) to complete your setup. Make sure to test if you are able to create and open an application before you go to the next step.
 
@@ -35,6 +36,17 @@ npm install
 ```sh
 ng s -o
 ```
+
+## Configure Visual Studio Code
+The recommended editor for this project is Visual Studio Code. The following extensions are mandatory to use during developing: 
+
+* [TS Lint](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-typescript-tslint-plugin)
+* [Angular Language Service](https://marketplace.visualstudio.com/items?itemName=Angular.ng-template)
+
+The following list contains recommended plugins: 
+[Recommended plugins](https://gist.github.com/rubenb994/ddb33b7ca3139441c6b5f38f9d2b437f)
+
+The extensions can be imported with the use of the Visual Studio Code plugin [Settings Sync](https://marketplace.visualstudio.com/items?itemName=Shan.code-settings-sync)
 
 
 *Wiki version 0.2
