@@ -19,21 +19,23 @@ Follow the steps on [https://angular.io/guide/setup-local](https://angular.io/gu
 ## Cloning the repository and installing packages
 First we need to make sure you've got Git installed to be able to run Git commands. If you need to install Git, follow the steps on:[https://git-scm.com/book/en/v2/Getting-Started-Installing-Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git).
 
-    Git Clone https://git.fhict.nl/dex/dex-frontend.git
+On your device of choice, navigate to the folder in which you would like to clone the repository. Once in the right folder, open your terminal of choice and clone the repository by using the following command.
 
-On your device of choice, navigate to the folder in which you would like to clone the repository. Once in the right folder, clone the repository you are going to work on by using the following command
-
-Git clone
+1. Clone the repo
+```sh
+git clone https://git.fhict.nl/dex/dex-frontend.git
+```
+2. Install NPM packages
+```sh
 npm install
-ng serve -o
-localhost:4200
+```
+3. Open the folder with VS Code
+4. Open new terminal `CTRL + SHIFT + ~`
+4. Serve the application with the Angular CLI
+```sh
+ng s -o
+```
 
-## Working on the application
-SCSS
 
-
-
-
-
-*Wiki version 0.1
+*Wiki version 0.2
 Last updated on: 30-03-2020*
