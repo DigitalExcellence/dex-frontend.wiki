@@ -24,7 +24,7 @@ On your device of choice, navigate to the folder in which you would like to clon
 
 1. Clone the repo
 ```sh
-git clone https://git.fhict.nl/dex/dex-frontend.git
+git clone https://github.com/DigitalExcellence/dex-frontend.git
 ```
 2. Install NPM packages
 ```sh
