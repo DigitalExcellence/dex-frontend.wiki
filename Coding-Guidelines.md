@@ -70,6 +70,23 @@ Don't ❌
 ```css
 .goback_button
 ```
+
+As a general guideline, [BEM](http://getbem.com/naming/) should be followed. In short, this means that when naming 'elements', referring to HTML elements that are part of a larger component named a 'block' (e.g. list items in a list), the class name should be prepended with two underscores plus the element name.
+
+```scss
+.project-tags {
+  &__tag { } // Produces .project-tags__tag as class name
+}
+```
+
+In addition to this, element modifiers should be named similarly using two dashes instead of underscores, indicating that the class is used to _modify_ the looks of an element or block.
+
+```scss
+.button {
+  &--size-large { } // Produces .button--size-large as class name
+}
+```
+
 ### Typescript
 For naming of typescript variables and methods use `pascalCase`.
 Methods which are triggered by changes such as clicking a button or changing a selector should be start with `on`, such as `onClickBackButton` and`onUserSelectChange()`.
