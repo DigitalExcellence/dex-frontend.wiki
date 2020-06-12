@@ -5,6 +5,7 @@ In this wiki we are going to explain the first steps you need to take for develo
 1. Setting up the local environment and workspace for Angular
 2. Cloning the repository and installing packages
 3. Working on the application
+4. _(Optional)_ Running the backend services
 
 
 ## Setting up the local environment and workspace for Angular
@@ -48,6 +49,5 @@ The following list contains recommended plugins:
 
 The extensions can be imported with the use of the Visual Studio Code plugin [Settings Sync](https://marketplace.visualstudio.com/items?itemName=Shan.code-settings-sync)
 
-
-*Wiki version 0.2
-Last updated on: 30-03-2020*
+## Running the backend services
+To learn how to run the backend services please refer to [this](https://github.com/DigitalExcellence/dex-backend/wiki/Getting-Started) wiki article.
