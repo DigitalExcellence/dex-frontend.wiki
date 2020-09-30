@@ -5,4 +5,4 @@ A lot of employees and students of FHICT create a lot of nice products. As a hob
 To learn what DeX is and what our goals are, visit [this](https://github.com/DigitalExcellence/dex-backend/wiki/General-Description) wiki article.
 
 ### Getting Started
-To get your local development environment up and running, follow the steps described [here.](https://github.com/DigitalExcellence/dex-backend/wiki/Getting-Started)
+To get your local development environment up and running, follow the steps described [here.](https://github.com/DigitalExcellence/dex-frontend/wiki/Getting-Started)
