@@ -22,3 +22,4 @@
 * [How to Wiki](https://github.com/DigitalExcellence/dex-backend/wiki/How-to-Wiki)
 * [Coding Guidelines Backend](https://github.com/DigitalExcellence/dex-backend/wiki/Coding-guidelines)
 * [Coding Guidelines Frontend](https://github.com/DigitalExcellence/dex-frontend/wiki/Coding-Guidelines)
+* [How to use: Animations](https://github.com/DigitalExcellence/dex-frontend/wiki/How-to-use:-Animations)
