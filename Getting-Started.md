@@ -35,7 +35,7 @@ npm install
 4. Open new terminal `CTRL + SHIFT + ~`
 4. Serve the application with the Angular CLI
 ```sh
-ng s -o
+npm start
 ```
 
 ## Configure Visual Studio Code
