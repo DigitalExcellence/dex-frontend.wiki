@@ -14,6 +14,7 @@
 
 ### Tools
 * [SonarQube Local](https://github.com/DigitalExcellence/dex-backend/wiki/SonarQube)
+* [How to use: SendGrid](https://github.com/DigitalExcellence/dex-frontend/wiki/How-to-use:-SendGrid)
 
 ### Research
 * [Gitlab & Github Source](https://github.com/DigitalExcellence/dex-backend/wiki/Research-GitHub-and-GitLab)
